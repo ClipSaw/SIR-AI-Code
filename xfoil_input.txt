@@ -1,0 +1,11 @@
+LOAD temp_airfoil.dat
+PANE
+OPER
+VISC 100000
+ITER 100
+PACC
+polar_output.txt
+
+ALFA 10
+
+QUIT

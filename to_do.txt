@@ -1,0 +1,6 @@
+To-Do:
+    Main training execution script (training.py)
+    Generation script (generation.py)
+    Export to .dat format (to be done in generation.py)
+    Batch evaluation script
+    Analysis/visualization for my report
